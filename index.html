@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JAY MOTORCYCLE SHOP</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+    header { background: #111; color: #fff; }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .logo { font-size: 1.6rem; font-weight: bold; color: #ff7a00; }
+    nav a:hover { color: #ff7a00; }
+
+  
+    .hero {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      padding: 60px 20px;
+      align-items: center;
+    }
+
+    .hero-text h1 { font-size: 3rem; margin-bottom: 20px; }
+    .hero-text span { color: #ff7a00; }
+    .hero-text p { margin-bottom: 30px; color: #ccc; max-width: 450px; }
+
+    .hero-text button {
+      padding: 15px 30px;
+      background: #ff7a00;
+      border: none;
+      color: #fff;
+      font-size: 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 480px;
+      display: block;
+      margin: auto;
+    }
+
+
+    section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    section h2 { text-align: center; margin-bottom: 40px; font-size: 2rem; }
+    .products {
+      display: grid;
+      grid-template-columns:1fr 1fr 1fr;
+      gap: 25px;
+    }
+
+    .product {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .product img {
+      width: 100%;
+      max-height: 200px;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+
+    .product h3 { margin-bottom: 10px; }
+    .price { color: #ff7a00; font-weight: bold; margin-top: 10px; }
+
+    .contact { background: #111; color: #fff; text-align: center; }
+    .contact p { margin: 10px 0; }
+
+    footer {
+      background: #000;
+      color: #aaa;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      margin-top: 50px;
+      width: 100%;
+
+    }
+
+    @media (max-width: 992px) {
+      .hero { grid-template-columns: 1fr; text-align: center; }
+      .hero-text p { margin: 0 auto 30px; }
+      .products { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 600px) {
+      nav { display: none; }
+      .hero-text h1 { font-size: 2.2rem; }
+      .products { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <div class="logo">JAY MOTOR SHOP</div>
+  </div>
+
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Welcome to <span>Jay Motorcycle Shop</span></h1>
+      <p>Find powerful, stylish, and reliable motorcycles built for every road and rider.</p>
+    </div>
+</header>
+
+<section id="motorcycles">
+  <h2>Featured Motorcycles</h2>
+  <div class="products">
+    <div class="product">
+      <img src="BIKE.webp" alt="Sport Bike" />
+      <h3>Sport Bike 250cc</h3>
+      <p>Fast, lightweight, and aggressive design.</p>
+      <div class="price">₱150,000</div>
+    </div>
+
+    <div class="product">
+      <img src="BIKE1.webp" alt="Cruiser Bike" />
+      <h3>Cruiser 400cc</h3>
+      <p>Comfortable ride for long distances.</p>
+      <div class="price">₱220,000</div>
+    </div>
+
+    <div class="product">
+      <img src="bike2.jpg" alt="Adventure Bike" />
+      <h3>Adventure 650cc</h3>
+      <p>Built for city roads and off-road trips.</p>
+      <div class="price">₱380,000</div>
+    </div>
+  </div>
+
+<footer>
+  &copy; 2025 JAY MOTORCYCLE SHOP. All rights reserved.
+</footer>
+
+</body>
+</html>
